@@ -1,0 +1,8 @@
+[03-Dec-2025 16:54:02 Europe/Moscow] Ошибка истории: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'a.applied_at' in 'field list'
+[03-Dec-2025 16:54:11 Europe/Moscow] Ошибка при выборе специальности: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'user_id' in 'field list'
+[03-Dec-2025 16:54:33 Europe/Moscow] Ошибка истории: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'a.applied_at' in 'field list'
+[03-Dec-2025 17:36:47 Europe/Moscow] Ошибка DeepSeek: {"error":{"message":"Authentication Fails, Your api key: ****o123 is invalid","type":"authentication_error","param":null,"code":"invalid_request_error"}}
+[03-Dec-2025 17:48:08 Europe/Moscow] Ошибка DeepSeek: 
+[03-Dec-2025 17:51:50 Europe/Moscow] Ошибка DeepSeek: {"error":{"message":"Insufficient Balance","type":"unknown_error","param":null,"code":"invalid_request_error"}}
+[03-Dec-2025 17:53:27 Europe/Moscow] Ошибка DeepSeek: {"error":{"message":"Insufficient Balance","type":"unknown_error","param":null,"code":"invalid_request_error"}}
+[03-Dec-2025 17:55:20 Europe/Moscow] Ошибка DeepSeek: {"error":{"message":"Insufficient Balance","type":"unknown_error","param":null,"code":"invalid_request_error"}}

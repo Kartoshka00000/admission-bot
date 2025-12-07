@@ -1,0 +1,125 @@
+/* === BASE === */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", Arial, sans-serif;
+    background: linear-gradient(135deg, #341060, #1b0a2a);
+    color: #f9f9f9;
+}
+
+/* === LOGIN PAGE === */
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.login-box {
+    background: #270e40;
+    padding: 40px 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-box h2 {
+    margin-bottom: 25px;
+    color: #08d9d6;
+    font-size: 28px;
+}
+
+/* === FORM === */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+form label {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    font-size: 15px;
+    font-weight: 500;
+    color: #f9f9f9;
+}
+
+form input[type="email"],
+form input[type="password"] {
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    background: #1f0e33;
+    color: #fff;
+    font-size: 16px;
+}
+
+form input:focus {
+    outline: none;
+    border-color: #08d9d6;
+    box-shadow: 0 0 5px #08d9d6;
+}
+
+/* === BUTTON === */
+form button {
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    background: #08d9d6;
+    color: #000;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #0be7e3;
+}
+
+/* === MESSAGES === */
+.error-message {
+    color: #ff6b6b;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.success-message {
+    color: #4ef542;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* === REGISTER LINK === */
+.register-link {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.register-link a {
+    color: #08d9d6;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+/* === BACK TO HOME === */
+.back-home {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.back-home a {
+    color: #08d9d6;
+    text-decoration: none;
+}
+
+.back-home a:hover {
+    text-decoration: underline;
+}

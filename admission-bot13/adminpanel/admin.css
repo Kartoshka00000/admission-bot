@@ -1,0 +1,178 @@
+/* === BASE === */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", Arial, sans-serif;
+    background: #eceff4; /* мягкий светлый фон */
+    color: #2e3440;
+}
+
+a {
+    color: #4c8bf5;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #316fde;
+}
+
+/* === LAYOUT === */
+.wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* === SIDEBAR === */
+.sidebar {
+    width: 240px;
+    background: #2e3440; /* глубокий серо-синий */
+    padding: 25px 20px;
+    color: #eceff4;
+    border-right: 1px solid rgba(255,255,255,0.08);
+}
+
+.sidebar h2 {
+    text-align: center;
+    color: #4c8bf5;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #d8dee9;
+    background: #3b4252;
+    transition: 0.25s;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+    background: #434c5e;
+}
+
+/* === CONTENT === */
+.content {
+    flex: 1;
+    padding: 40px;
+}
+
+.content h1,
+.content h2,
+.content h3 {
+    color: #4c8bf5;
+}
+
+/* === TABLES === */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+table thead {
+    background: #d8e0f5;
+}
+
+table th, table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+table th {
+    color: #4c8bf5;
+    text-align: left;
+}
+
+table tr:hover td {
+    background: #f1f4fb;
+}
+
+td[contenteditable="true"] {
+    background: #eaf0ff;
+    border-radius: 4px;
+}
+
+/* === FILTER FORM === */
+.filter-table input {
+    background: #ffffff;
+    border: 1px solid #cdd5e0;
+    padding: 10px;
+    border-radius: 6px;
+    width: 120px;
+    color: #333;
+}
+
+.filter-table button {
+    background: #4c8bf5;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.filter-table button:hover {
+    background: #316fde;
+}
+
+/* === ADD FORM === */
+.add-table input {
+    width: 150px;
+    padding: 10px;
+    background: #ffffff;
+    border: 1px solid #cdd5e0;
+    border-radius: 6px;
+    color: #333;
+}
+
+/* === BUTTONS === */
+button.save-btn,
+button.delete-btn {
+    padding: 7px 14px;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+button.save-btn {
+    background: #4c8bf5;
+    color: white;
+}
+
+button.save-btn:hover {
+    background: #316fde;
+}
+
+button.delete-btn {
+    background: #d43f3f;
+    color: white;
+}
+
+button.delete-btn:hover {
+    background: #bb3535;
+}
+
+.add-table button {
+    background: #4c8bf5;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.add-table button:hover {
+    background: #316fde;
+}
